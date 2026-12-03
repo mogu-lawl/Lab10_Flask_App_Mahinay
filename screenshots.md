@@ -8,3 +8,12 @@ https://github.com/mogu-lawl/Lab10_Flask_App_Mahinay/blob/main/app.py
 ![woah](./screenshots/main4.png)
 ![woah](./screenshots/main5.png)
 ![woah](./screenshots/main1.png)
+
+
+
+## Output: Additional Exercise 1
+
+
+
+
+## Output: Additional Exercise 2
