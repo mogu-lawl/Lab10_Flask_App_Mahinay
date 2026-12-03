@@ -11,9 +11,14 @@ https://github.com/mogu-lawl/Lab10_Flask_App_Mahinay/blob/main/app.py
 
 
 
-## Output: Additional Exercise 1
+## Test Output: Additional Exercise 1
+![woah](./screenshots/exercise1.1.png)
+![woah](./screenshots/exercise1.2.png)
+![woah](./screenshots/exercise1.3.png)
 
 
 
-
-## Output: Additional Exercise 2
+## Test Output: Additional Exercise 2
+![woah](./screenshots/exercise2.1.png)
+![woah](./screenshots/exercise2.2.png)
+![woah](./screenshots/exercise3.3.png)
