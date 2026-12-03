@@ -25,7 +25,7 @@ https://github.com/mogu-lawl/Lab10_Flask_App_Mahinay/blob/main/app.py
 ![woah](./screenshots/models.py.png)
 
 ## Code Solution: grant_admin.py
-![woah](./screenshots/grant_admin.py1.png)
+![woah](./screenshots/grant_admin.py.png)
 
 ## Code Solution: admin.html
 ![woah](./screenshots/admin.html.png)
