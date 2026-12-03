@@ -9,7 +9,32 @@ https://github.com/mogu-lawl/Lab10_Flask_App_Mahinay/blob/main/app.py
 ![woah](./screenshots/main5.png)
 ![woah](./screenshots/main1.png)
 
+## Code Solution: app.py
+![woah](./screenshots/app.py1.png)
+![woah](./screenshots/app.py2.png)
+![woah](./screenshots/app.py3.png)
+![woah](./screenshots/app.py4.png)
+![woah](./screenshots/app.py5.png)
+![woah](./screenshots/app.py6.png)
+![woah](./screenshots/app.py7.png)
+![woah](./screenshots/app.py8.png)
+![woah](./screenshots/app.py9.png)
+![woah](./screenshots/app.py10.png)
 
+## Code Solution: models.py
+![woah](./screenshots/models.py.png)
+
+## Code Solution: grant_admin.py
+![woah](./screenshots/grant_admin.py1.png)
+
+## Code Solution: admin.html
+![woah](./screenshots/admin.html.png)
+
+## Code Solution: profile.html
+![woah](./screenshots/profile.html.png)
+
+## Code Solution: student.html
+![woah](./screenshots/students.html.png)
 
 ## Test Output: Additional Exercise 1
 ![woah](./screenshots/exercise1.1.png)
